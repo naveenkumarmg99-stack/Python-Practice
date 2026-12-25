@@ -1,0 +1,12 @@
+Problem 1: Even or Odd
+
+Input:
+num = 10
+
+Output:
+Even
+
+Logic:
+If the remainder after dividing
+the number by 2 is zero, it is even.
+Otherwise, it is odd.
